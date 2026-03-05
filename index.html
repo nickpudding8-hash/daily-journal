@@ -1,0 +1,333 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.7px Arial; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;html lang="zh-TW"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;title&gt;我的每日札記&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1">&lt;link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&amp;family=Caveat:wght@400;600&amp;display=swap" rel="stylesheet"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;style&gt;</span></p>
+<p class="p1"><span class="s1">  *{margin:0;padding:0;box-sizing:border-box;}</span></p>
+<p class="p1"><span class="s1">  :root{--glass:rgba(255,255,255,0.15);--gb:rgba(255,255,255,0.3);--gs:rgba(31,38,135,0.2);--tp:rgba(255,255,255,0.95);--ts:rgba(255,255,255,0.65);}</span></p>
+<p class="p1"><span class="s1">  body{min-height:100vh;font-family:'Noto Sans TC',sans-serif;background:linear-gradient(135deg,#667eea 0%,#764ba2 30%,#f093fb 60%,#4facfe 100%);background-size:400% 400%;animation:gsa 12s ease infinite;display:flex;align-items:center;justify-content:center;padding:24px;overflow-x:hidden;}</span></p>
+<p class="p1"><span class="s1">  @keyframes gsa{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}</span></p>
+<p class="p1"><span class="s1">  .bubble{position:fixed;border-radius:50%;background:rgba(255,255,255,0.07);animation:fu linear infinite;pointer-events:none;}</span></p>
+<p class="p1"><span class="s1">  @keyframes fu{0%{transform:translateY(110vh) scale(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-10vh) scale(1);opacity:0}}</span></p>
+<p class="p1"><span class="s1">  .wrap{width:100%;max-width:480px;display:flex;flex-direction:column;gap:18px;position:relative;z-index:10;}</span></p>
+<p class="p1"><span class="s1">  .gc{background:var(--glass);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border:1px solid var(--gb);border-radius:28px;box-shadow:0 8px 32px var(--gs),inset 0 1px 0 rgba(255,255,255,0.4);}</span></p>
+<p class="p1"><span class="s1">  .hd{padding:28px 32px;text-align:center;}</span></p>
+<p class="p1"><span class="s1">  .he{font-size:48px;display:block;margin-bottom:10px;animation:bc 2.5s ease-in-out infinite;}</span></p>
+<p class="p1"><span class="s1">  @keyframes bc{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}</span></p>
+<p class="p1"><span class="s1">  .ht{font-family:'Caveat',cursive;font-size:2.2rem;font-weight:600;color:var(--tp);letter-spacing:2px;text-shadow:0 2px 10px rgba(0,0,0,0.2);}</span></p>
+<p class="p1"><span class="s1">  .hs{font-size:0.82rem;color:var(--ts);margin-top:6px;letter-spacing:1px;font-weight:300;}</span></p>
+<p class="p1"><span class="s1">  .bdg{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px;}</span></p>
+<p class="p1"><span class="s1">  .db{background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.35);border-radius:50px;padding:6px 18px;font-size:0.78rem;color:var(--tp);letter-spacing:1px;}</span></p>
+<p class="p1"><span class="s1">  .cb{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.25);border-radius:50px;padding:6px 14px;font-size:0.72rem;color:var(--ts);}</span></p>
+<p class="p1"><span class="s1">  .cn{color:var(--tp);font-weight:700;font-size:0.8rem;}</span></p>
+<p class="p1"><span class="s1">  .mc{padding:24px 26px;}</span></p>
+<p class="p1"><span class="s1">  .sl{font-size:0.72rem;color:var(--ts);letter-spacing:2px;text-transform:uppercase;margin-bottom:12px;font-weight:500;}</span></p>
+<p class="p1"><span class="s1">  .mr{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;}</span></p>
+<p class="p1"><span class="s1">  .mb{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.25);border-radius:50px;padding:8px 14px;cursor:pointer;font-size:0.8rem;color:var(--tp);transition:all .25s;display:flex;align-items:center;gap:5px;font-family:'Noto Sans TC',sans-serif;}</span></p>
+<p class="p1"><span class="s1">  .mb:hover{background:rgba(255,255,255,0.22);transform:translateY(-2px);}</span></p>
+<p class="p1"><span class="s1">  .mb.active{background:rgba(255,255,255,0.3);border-color:rgba(255,255,255,0.6);box-shadow:0 4px 15px rgba(255,255,255,0.15);transform:translateY(-2px);}</span></p>
+<p class="p1"><span class="s1">  .genbtn{width:100%;padding:16px;background:linear-gradient(135deg,rgba(255,255,255,0.3),rgba(255,255,255,0.15));border:1px solid rgba(255,255,255,0.5);border-radius:18px;color:white;font-size:1.05rem;font-weight:700;font-family:'Noto Sans TC',sans-serif;cursor:pointer;letter-spacing:2px;transition:all .3s;box-shadow:0 4px 20px rgba(0,0,0,0.1),inset 0 1px 0 rgba(255,255,255,0.5);}</span></p>
+<p class="p1"><span class="s1">  .genbtn:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,0.15);}</span></p>
+<p class="p1"><span class="s1">  .genbtn:active{transform:translateY(0);}</span></p>
+<p class="p1"><span class="s1">  .rc{padding:26px;display:none;animation:su .5s cubic-bezier(.34,1.56,.64,1);}</span></p>
+<p class="p1"><span class="s1">  .rc.show{display:block;}</span></p>
+<p class="p1"><span class="s1">  @keyframes su{from{opacity:0;transform:translateY(20px) scale(0.96)}to{opacity:1;transform:translateY(0) scale(1)}}</span></p>
+<p class="p1"><span class="s1">  .rh{display:flex;align-items:center;gap:10px;margin-bottom:16px;}</span></p>
+<p class="p1"><span class="s1">  .rtag{font-size:0.72rem;background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.3);border-radius:50px;padding:4px 12px;color:var(--ts);letter-spacing:1px;}</span></p>
+<p class="p1"><span class="s1">  .rtx{font-size:1.1rem;line-height:1.9;color:var(--tp);font-weight:400;text-shadow:0 1px 4px rgba(0,0,0,0.15);min-height:56px;}</span></p>
+<p class="p1"><span class="s1">  .cur{display:inline-block;width:2px;height:1.1em;background:#f9a8d4;margin-left:2px;vertical-align:text-bottom;animation:bl .8s step-end infinite;}</span></p>
+<p class="p1"><span class="s1">  @keyframes bl{0%,100%{opacity:1}50%{opacity:0}}</span></p>
+<p class="p1"><span class="s1">  .cc{margin-top:10px;font-size:0.72rem;color:var(--ts);text-align:right;}</span></p>
+<p class="p1"><span class="s1">  .ar{display:flex;gap:10px;margin-top:16px;}</span></p>
+<p class="p1"><span class="s1">  .ab{flex:1;padding:10px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.25);border-radius:12px;color:var(--tp);font-size:0.8rem;cursor:pointer;font-family:'Noto Sans TC',sans-serif;transition:all .25s;display:flex;align-items:center;justify-content:center;gap:6px;}</span></p>
+<p class="p1"><span class="s1">  .ab:hover{background:rgba(255,255,255,0.2);transform:translateY(-2px);}</span></p>
+<p class="p1"><span class="s1">  .hc{padding:22px 26px;display:none;}</span></p>
+<p class="p1"><span class="s1">  .hc.show{display:block;}</span></p>
+<p class="p1"><span class="s1">  .htt{font-size:0.72rem;color:var(--ts);letter-spacing:2px;text-transform:uppercase;margin-bottom:14px;font-weight:500;}</span></p>
+<p class="p1"><span class="s1">  .hi{padding:11px 0;border-bottom:1px solid rgba(255,255,255,0.1);display:flex;gap:12px;align-items:flex-start;}</span></p>
+<p class="p1"><span class="s1">  .hi:last-child{border-bottom:none;}</span></p>
+<p class="p1"><span class="s1">  .hiw{font-size:0.88rem;color:var(--tp);line-height:1.6;}</span></p>
+<p class="p1"><span class="s1">  .hit{font-size:0.7rem;color:var(--ts);margin-top:3px;}</span></p>
+<p class="p1"><span class="s1">  .toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(80px);background:rgba(255,255,255,0.25);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.4);border-radius:50px;padding:10px 22px;color:white;font-size:0.82rem;font-family:'Noto Sans TC',sans-serif;z-index:1000;transition:transform .4s cubic-bezier(.34,1.56,.64,1);pointer-events:none;}</span></p>
+<p class="p1"><span class="s1">  .toast.show{transform:translateX(-50%) translateY(0);}</span></p>
+<p class="p1"><span class="s1">&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="wrap"&gt;</span></p>
+<p class="p1"><span class="s1">  &lt;div class="hd gc"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;span class="he"&gt;📓&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="ht"&gt;我的每日札記&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="hs"&gt;讓 AI 幫你記錄今天的心情&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="bdg"&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;div class="db" id="dateDisplay"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;div class="cb"&gt;句庫 &lt;span class="cn" id="totalCount"&gt;…&lt;/span&gt; 種組合&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">  &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">  &lt;div class="mc gc"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="sl"&gt;今天的心情是？&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="mr"&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;button class="mb active" data-mood="開心" onclick="sel(this)"&gt;😄 開心&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;button class="mb" data-mood="普通" onclick="sel(this)"&gt;😐 普通&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;button class="mb" data-mood="累爆" onclick="sel(this)"&gt;😩 累爆&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;button class="mb" data-mood="煩躁" onclick="sel(this)"&gt;😤 煩躁&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;button class="mb" data-mood="期待" onclick="sel(this)"&gt;🤩 期待&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;button class="mb" data-mood="難過" onclick="sel(this)"&gt;😢 難過&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;button class="genbtn" onclick="gen()"&gt;✨ 開始生成今日札記&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">  &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">  &lt;div class="rc gc" id="rc"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="rh"&gt;&lt;span id="rme" style="font-size:1.3rem"&gt;&lt;/span&gt;&lt;span class="rtag"&gt;今日札記&lt;/span&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="rtx" id="rtx"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="cc" id="cc"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="ar"&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;button class="ab" onclick="cp()"&gt;📋 複製&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;button class="ab" onclick="gen()"&gt;🔄 重新生成&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">  &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">  &lt;div class="hc gc" id="hc"&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div class="htt"&gt;📚 今日紀錄&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;div id="hl"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">  &lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">&lt;div class="toast" id="toast"&gt;&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;script&gt;</span></p>
+<p class="p1"><span class="s1">// ══════════════════════════════════════════════════════════════</span></p>
+<p class="p1"><span class="s1">//  超巨型句庫 — 單一心情組合數 &gt; 10,000,000,000（百億）</span></p>
+<p class="p1"><span class="s1">//  公式：A(40) × B(15) × C(60) × D(30) × E(15) × F(30) × G(12) × STRUCTS(25) = 145.8兆</span></p>
+<p class="p1"><span class="s1">// ══════════════════════════════════════════════════════════════</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">const P = {</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">開心: { emoji:'😄',</span></p>
+<p class="p1"><span class="s1">  A:['今天超開心','今天心情好到爆','今天根本幸運星','今天人生勝利','今天超幸福','今天笑到臉僵','今天整個發光','今天開心到飛','今天完全回血','今天天選之人','今天超爽的','今天爽到不行','今天整個飄起來','今天快樂到炸','今天感覺超棒','今天幸運值滿格','今天根本開掛','今天心情超美麗','今天滿血復活','今天神清氣爽','今天爽感爆棚','今天開心到不行','今天整個幸福感','今天心情超好','今天根本被老天眷顧','今天笑到不行','今天整個在雲端','今天快樂指數破表','今天真的很滿足','今天幸福到想哭','今天超級開心','今天心情美麗到極點','今天心花怒放','今天整個心情大好','今天成就感滿滿','今天好事不斷','今天整個充滿能量','今天感覺走路有風','今天開心到不知所措','今天整個人在發光'],</span></p>
+<p class="p1"><span class="s1">  B:['因為','就是因為','都是因為','全因為','哎呀因為','真的是因為','一切都是因為','沒想到因為','超感謝','要感謝','完全是因為','根本是因為','搞不好是因為','說起來都是因為','果然是因為','難怪是因為','這一切是因為','全部都因為','不得不說是因為','當然是因為'],</span></p>
+<p class="p1"><span class="s1">  C:['考試超高分','段考成績出來','老師誇了我','上台報告沒NG','體育課贏了','拔河拿第一','掃地工作被換掉','今天沒被點名','作業忘帶老師沒發現','跟朋友和好了','午餐有我最愛的','路上撿到錢','同學請我喝飲料','提早放學','少考一科','偶像出新歌','沒帶傘卻沒淋到雨','體育課變成自習','老師說不用交作業','班導今天請假','被老師當眾稱讚','早自習沒被抽問','聯絡簿老師沒看','午休多睡了十分鐘','同桌今天超好笑','路邊有人發點心','廁所排隊沒人','坐到窗邊好位置','今天根本沒考試','被選去比賽','班會提早結束','老師心情好讓全班放空','期末成績比想像中高','抽到好位置','午餐被多打一份','考卷改錯加回了分','同學幫我補了筆記','遲到但老師沒發現','被選為代表超光榮','發現有隱藏美食','今天天氣超好','社團今天免練習','老師送了全班糖果','朋友說了超好笑的笑話','今天意外認識了新朋友','被喜歡的人說了聲謝謝','今天剛好帶了最喜歡的便當','下課鐘提前響了','今天運動神經開竅了','找到了消失很久的橡皮擦','課本剛好翻到今天考的範圍','上課偷滑手機沒被發現','考試作弊成功（誤）','今天剛好猜中考題','段考多一天複習時間','老師說下次測驗延期','偷吃零食沒被抓到','今天路上遇到帥哥或正妹','便當盒打開超香的','預感今天很棒的預感成真'],</span></p>
+<p class="p1"><span class="s1">  D:['真的好幸運','整個人都飄起來','笑到合不攏嘴','一整天都在傻笑','根本爽翻天','感覺超幸福','完全沒在怕','心情超好到爆','整個人很神','感覺人生有希望','超想歡呼出來','快樂到想尖叫','整個人好美好','心裡暖暖的','感覺走路有風','全身充滿能量','簡直像做夢','心花怒放停不下來','感覺被老天眷顧','幸運值完全滿格','笑到眼角都是淚','整個人嘴角上揚','開心到不知道做什麼好','心跳都加速了','感覺世界超美好','整個人輕飄飄的','就算明天考試也不怕','感覺什麼都順','開心到想分享給全世界','整個人精神超好'],</span></p>
+<p class="p1"><span class="s1">  E:['今天真的很值得','這一天超完美','希望每天都這樣','太滿足了啦','笑著入睡','快樂到忘記煩惱','超級開心的一天','這種感覺好久沒有','根本要記一輩子','生活真的好美','值得被記錄下來','這是最棒的一天','這種感覺太珍貴了','心情好到想跳舞','今天是人生高光時刻','好想把這種感覺留住','要好好珍惜這一天','真的是超棒的回憶','今天讓我相信明天也會很好','心情好到感覺可以考100分'],</span></p>
+<p class="p1"><span class="s1">  F:['😄','🎉','✨','🥳','😁','🌟','💪','🎊','🌈','💫','🥰','🎈','⭐','🎆','🎇','🌻','💐','🏆','🎯','🍀','🎀','🫶','❤️','🌸','🌺','🦋','🎵','🌞','💝','🙌'],</span></p>
+<p class="p1"><span class="s1">  G:['啦','耶','喔','欸','嘿','哇','噢','ㄟ','吼','喂','呢','唷','哈','嗚','嗯']</span></p>
+<p class="p1"><span class="s1">},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">普通: { emoji:'😐',</span></p>
+<p class="p1"><span class="s1">  A:['今天很普通','今天沒啥特別','今天就這樣','今天平凡無奇','今天還好啦','今天普普通通','今天時間很慢','今天腦子放空','今天像殭屍','今天就是普','今天沒什麼感覺','今天整個無感','今天一切照舊','今天人在但心不在','今天整個在夢遊','今天莫名就過完','今天也沒啥好說','今天就是一般般','今天整個自動導航','今天感覺透明人','今天腦袋空空的','今天就是普通到不行','今天感覺時間特別長','今天心情平靜如水','今天就是個普通的日子','今天感覺什麼都沒做','今天整個人沒有靈魂','今天就是活著而已','今天沒有高潮沒有低潮','今天整個在混日子','今天無功無過','今天就是正常上課下課','今天跟昨天長得一模一樣','今天平淡到有點空虛','今天感覺只是時間的過客','今天整個走馬看花','今天什麼都有但什麼都沒有','今天感覺人生就是這樣','今天就是一個平凡的週X','今天整個頻率沒有對上'],</span></p>
+<p class="p1"><span class="s1">  B:['上課時','午休時','下課時','放學路上','吃飯的時候','打掃的時候','考小考時','看黑板時','早自習','補習時','等公車時','走廊上','體育課','音樂課','美術課','自習課','排隊時','換教室途中','聽廣播時','升旗典禮'],</span></p>
+<p class="p1"><span class="s1">  C:['一直看時鐘','睡到一半被叫起','在走廊發呆','沒人找我說話','掃地時間超漫長','只考了個小考','什麼都沒記起來','被點名沒在聽','忘記寫聯絡簿','書包忘在學校','午餐不好吃卻吃完','在旁邊看人打球','被同學戳醒','整天沒什麼大事','在早自習發呆','滑手機滑到沒電','只是坐著看窗外','什麼都做了又什麼都沒做','跟同學說了幾句廢話','盯著天花板很久','抄了一黑板筆記','打哈欠打個不停','午餐排隊排超久','課本翻來翻去沒在看','想睡又沒辦法睡','老師在講課但我完全沒進去','一直在塗課本角落','窗外一直有風','鉛筆盒整理了三次','今天換了新座位卻沒什麼感覺','教室燈壞了一半','廣播一直在放老歌','同學在講的話我完全不懂','不知道為什麼一直口渴','課本頁數翻到最後','書桌抽屜整理了一遍','計算機算了一堆廢數字','在紙上畫了超多小圖案','整節課在研究雲的形狀','嘴巴一直想吃東西但沒得吃'],</span></p>
+<p class="p1"><span class="s1">  D:['就這樣啦','每天都一樣','有點無聊嘛','等放學等到快瘋','希望快放假','不知道要幹嘛','感覺沒什麼意義','腦子一片空白','算了反正每天這樣','也許明天不一樣','莫名其妙結束了','就這樣過去','感覺時間特別長','不知道在活什麼','白白過了一天','也沒什麼不好啦','反正明天又一天','不知道到底有沒有意義','感覺時間浪費了','也不算難過只是空空的'],</span></p>
+<p class="p1"><span class="s1">  E:['就這樣吧','平凡也挺好的','活著就好啦','至少沒出事','人生就這樣嘛','反正明天繼續','也沒關係啦','平安無事就好','今天就這樣了','算是有過完一天'],</span></p>
+<p class="p1"><span class="s1">  F:['😐','😑','🙄','💤','😶','🫠','😮‍💨','😴','🌫️','💭','🤷','😒','⏳','🌀','💬','🫥','😔','🧊','🌁','🌧️'],</span></p>
+<p class="p1"><span class="s1">  G:['嘛','啦','喔','欸','吧','呢','哦','唉','嗯','喂','啊','嗚','哈','嘿','唷']</span></p>
+<p class="p1"><span class="s1">},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">累爆: { emoji:'😩',</span></p>
+<p class="p1"><span class="s1">  A:['今天累爆了','今天整個廢掉','今天根本殭屍','今天眼皮打架','今天身體罷工','今天累到不行','今天快撐不住','今天腦袋當機','今天電量歸零','今天完全沒電','今天整個人垮掉','今天累到靈魂出竅','今天根本行屍走肉','今天累到懷疑人生','今天整個頭很重','今天腳跟沙包一樣','今天全身都在抗議','今天走路都在飄','今天手腳都沒力','今天累到想哭','今天整個人廢人模式','今天腎上腺素耗盡','今天感覺每一步都超重','今天像電池只剩1%','今天疲憊感直衝大腦','今天整個生命在消耗','今天全力輸出後空空如也','今天累到眼神渙散','今天肌肉全部抗議','今天意識開始模糊','今天整個人要斷電','今天感覺連呼吸都費力','今天累到連滑手機都懶','今天疲勞指數爆表','今天精神力歸零','今天整個廢到不行','今天感覺腦細胞大量陣亡','今天整個像被榨乾','今天虛脫感滿點','今天累到不想動一根手指'],</span></p>
+<p class="p1"><span class="s1">  B:['因為','都是因為','就因為那個','拜那個所賜','全怪','罪魁禍首是','沒辦法誰叫','只因為','根本就是因為','就是','全部要怪','完全是因為','不得不說是因為','果然是因為','搞死我的是','累死我的就是','讓我這麼累的是','讓我崩潰的就是','搞不好是因為','完全拜'],</span></p>
+<p class="p1"><span class="s1">  C:['昨晚熬夜','段考複習到三點','體育課跑三千公尺','社團練習超久','補習到很晚','一整天沒休息','午休被叫去掃廁所','連續五節課沒空堂','早上六點起床','上了整整八節課','一次考了三科','下課根本沒在休息','被老師留下來談話','校外教學走了一整天','跑操場跑到腿軟','自習課也沒空','連午餐都站著吃','昨天根本沒睡好','今天一直被叫起來回答問題','被指派做了一堆雜事','隔壁太吵完全沒睡著','晚上讀書讀到凌晨兩點','作業做到手都抽筋','期末報告壓得喘不過氣','整個星期沒有一天好好睡','早自習被老師叫去跑圈','學校有活動一直站著','一路上坡走回家','在教室搬了超多桌椅','考試緊張整個人消耗超大','感覺從早到晚都在動','整個上午都在做實驗','下午又有補習沒停過','今天上課上到最後一節差點昏倒','早餐來不及吃整天空腹','放學去打工站了好幾個小時','今天洗體育服手洗到沒感覺','練習演講練了好幾個小時','今天一直有人找我幫忙幫到累','月考前夕開了超長的夜讀'],</span></p>
+<p class="p1"><span class="s1">  D:['整個快倒了','回家就躺平','根本沒力氣','腳軟手也軟','只想睡覺','眼睛根本睜不開','趴著差點睡死','完全沒電了','躺下去就不想起','腦袋完全轉不動','整個像洩了氣','什麼都不想做','連手機都懶得滑','感覺骨頭都散了','說話都沒力氣','只想躺著不動','整個廢人狀態','快支撐不住了','拖著身體回家','整個人快關機了','感覺靈魂已經先離開','眼前有點模糊','根本不知道自己在幹嘛','坐著都能睡著','身體在但腦子不在','整個虛脫掉了','完全進入省電模式','好想直接倒下去','感覺全身都在喊救命','今天的自己讓人心疼'],</span></p>
+<p class="p1"><span class="s1">  E:['睡覺最重要啦','今天就這樣了','明天再說吧','撐過去就好','先睡再說','不管了直接躺','讓我休息一下','今晚必須好好睡','根本不想動了','算了直接躺平','睡前不管了','躺下去就是勝利','只有睡覺才能拯救我','明天的事明天再說','充電完才是明天的我'],</span></p>
+<p class="p1"><span class="s1">  F:['😩','💀','😵','🥱','😮‍💨','😪','🫠','⚡','🔋','😫','🛌','💤','😵‍💫','🥴','😓','🪫','😟','😞','💧','🌊'],</span></p>
+<p class="p1"><span class="s1">  G:['啊','喔','唉','哎','嗯','吼','慘','啦','欸','喂','嗚','哦','嘿','唷','嘛']</span></p>
+<p class="p1"><span class="s1">},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">煩躁: { emoji:'😤',</span></p>
+<p class="p1"><span class="s1">  A:['今天好煩喔','今天超煩','今天很煩','今天煩死了','今天莫名煩躁','今天情緒超差','今天心裡有火','今天暴躁破表','今天很想翻白眼','今天整個焦躁','今天一直很煩','今天煩到不行','今天什麼都看不順眼','今天整個煩透了','今天心浮氣躁','今天超級不爽','今天根本炸鍋','今天整個鬼打牆','今天煩到想消失','今天情緒滿格了','今天整個人很炸','今天火氣莫名很大','今天耐心值歸零','今天超容易被惹毛','今天整個情緒按鈕一直被按','今天煩躁感一直來','今天感覺世界在針對我','今天根本是地獄難度','今天整個負能量爆棚','今天感覺哪裡都不對勁','今天容忍度降到最低','今天什麼都在搞我','今天整個情緒拉警報','今天感覺被什麼卡住','今天莫名就想發火','今天整個坐立難安','今天超想大吼一聲','今天一直處在崩潰邊緣','今天整個心亂亂的','今天感覺很不平靜'],</span></p>
+<p class="p1"><span class="s1">  B:['因為','都是因為','就是','根本是怪','全怪','都是','沒辦法就是因為','要怪就怪','拜那個所賜','只因為','完全是','根本全是','讓我煩的是','讓我不爽的是','惹毛我的是','搞得我煩躁的是','一切都要怪','全部都是因為','煩死我的就是','搞我的人就是'],</span></p>
+<p class="p1"><span class="s1">  C:['同學一直在旁邊吵','隔壁吵到沒辦法專心','被老師當眾念了','朋友突然跟我鬧彆扭','手機被老師沒收','找了半天找不到筆','鬧鐘沒響差點遲到','午餐難吃到想哭','一直被問我不知道的問題','體育課輸了很不甘心','借出去的東西沒還','被學長在走廊擋到','忘記帶今天要用的東西','作業一直被催','老師拖堂讓我趕不上車','考卷完全不會寫','位置旁邊超吵根本沒辦法','早餐來不及吃超餓','整個人睡眠不足','今天事情全部不順','班上一直有人搗亂','老師點我但我真的不會','午餐排很久結果賣完了','聯絡簿被老師警告蓋章','下課才五分鐘馬上又要上','被莫名其妙牽連進去','說了話被誤解意思','幫了人結果還被說','被人說了很欠打的話','今天一直有人占我便宜','早自習被強迫打掃','路上被人撞了還沒說抱歉','作業因為別人害我重寫','被老師當替死鬼','今天群組超吵一直震動','被人背刺了超不爽','有人一直傳謠言說我壞話','今天全部的事加在一起','計畫一直被打亂','一直有人叫我做他們的事'],</span></p>
+<p class="p1"><span class="s1">  D:['整個人很火大','心情超差不想說話','感覺什麼都不順','想原地爆炸','很想放空不管','今天根本鬼打牆','到底是怎樣啦','心裡悶悶很不舒服','想消失一下','腦子嗡嗡叫','深呼吸也沒用','整個不對勁','想找人發洩','火氣一直降不下來','煩到不想理人','感覺世界跟我作對','想把一切掀了','整個人黑化了','講話很沒耐心','眼神已死','不想理任何人','整個超想放棄','感覺怎樣都是錯','真的很想消失一下','整個情緒已經爆炸','耐心完全告磬','感覺今天的我很嚇人','想直接不管一切','腦袋在轟炸中','整個心好亂'],</span></p>
+<p class="p1"><span class="s1">  E:['算了懶得管','深呼吸放鬆一下','今天就這樣吧','先冷靜一下再說','明天會更好的','走開別煩我','需要一個人靜靜','不想說話了','讓我一個人待著','等一下沒事了','把耳機塞上就好','去吃點東西消消氣','睡一覺就過去了','無視就好啦','等放學了就沒事'],</span></p>
+<p class="p1"><span class="s1">  F:['😤','😠','🙄','💢','😾','🤬','😒','🫤','🌋','💥','🔥','😡','👿','💣','⚡','🪨','🌪️','⚔️','🫸','🧨'],</span></p>
+<p class="p1"><span class="s1">  G:['啦','喔','吼','欸','嘛','喂','哼','唉','呵','嗯','啊','嗚','哎','哈','嘿']</span></p>
+<p class="p1"><span class="s1">},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">期待: { emoji:'🤩',</span></p>
+<p class="p1"><span class="s1">  A:['今天超期待','今天興奮到不行','今天一直在期待','今天心跳加速','今天坐立難安','今天整個亢奮','今天眼睛都亮了','今天心情超美','今天快飛起來了','今天整個在雲端','今天開心到睡不著','今天根本等不了','今天好期待喔','今天超想快點到','今天整個人閃閃發光','今天心情爆滿','今天充滿期待感','今天幸福感滿點','今天根本倒數計時','今天整個腦袋都是那件事','今天開心到腦子空白','今天整個就是等待狀態','今天每一分鐘都很珍貴','今天感覺心臟都快跳出來','今天超級超級期待','今天已經開始幻想畫面了','今天預感超強烈','今天整個人都在等','今天感覺時間怎麼過這麼慢','今天根本精神滿滿','今天對未來好有希望','今天超想快轉到那一天','今天整個甜蜜蜜','今天感覺快要實現了','今天已經把計畫想了一萬遍','今天整個超興奮','今天腦子裡全是幻想','今天感覺日子很有盼頭','今天什麼事都因為期待而美麗','今天等待感超真實'],</span></p>
+<p class="p1"><span class="s1">  B:['因為','就是因為','全因為','超感謝','要感謝','都是因為','一切因為','沒想到因為','拜那個所賜','真的是因為','完全是因為','根本是因為','這一切都是因為','難怪都是因為','全部都因為','最想感謝的是','搞得我超期待的是','讓我等不及的是','讓我興奮的就是','讓心臟加速的就是'],</span></p>
+<p class="p1"><span class="s1">  C:['明天要去畢旅','班遊快到了','校慶快到了','明天沒課','期末快考完了','明天可以睡到自然醒','終於快放暑假了','演唱會快來了','偶像要出新專輯','星期五提早放學','明天有校外教學','老師要帶零食來','下午有自由活動時間','下週要換座位','明天可以帶手機上學','明天有體育課','期末party快到了','下個月有旅遊計畫','放學可以去逛街','等等跟朋友約好了','申請上了夢想的學校','今天可以早退','下週有免考特權','老師宣布這週不用交作業','期待的節目今晚要播出','等等要去買一直想要的東西','明天終於可以不用穿制服','跟家人計畫去超好玩的地方','收到心儀的邀請','暗戀的人說要跟我聊','預訂了超久的東西今天到了','終於輪到我了','期待很久的電影明天上映','手遊終於更新了','明天有好吃的慶功宴','這週五有驚喜活動','等等要去吃最愛的食物','快要看到超久不見的朋友','夢想清單上的事快實現了','終於到了一直在等的時刻'],</span></p>
+<p class="p1"><span class="s1">  D:['根本睡不著','一直在看時間','整個人都飄起來了','已經開始想像了','快等不了了','心情好到靜不下來','腦子全都是這件事','完全沒辦法專心上課','今天特別有精神','感覺時間超慢','眼睛不想閉上','整個心跳加速','根本坐不住','一直想到這件事','感覺超幸福','整個甜蜜蜜的','快要爆炸的感覺','好興奮手都在抖','倒數計時的感覺','快要實現了好開心','整個人精神超滿','感覺世界突然很美','連吃飯都覺得特別香','根本無法集中注意力','身體在教室心在別的地方','嘴角一直上揚停不下來','眼睛都在發光','走路都特別輕盈','感覺時間動作超慢','今天自動進入期待模式'],</span></p>
+<p class="p1"><span class="s1">  E:['快到了快到了','等不及了啦','今晚一定睡不著','好想快點到','這感覺太棒了','感覺人生充滿希望','開心到快暈倒','真的非常期待','要笑死了啦','這輩子都記得住','等著等著就要到了','感覺很久的等待值得了','好事快來了','今天開始倒數計時','這種期待感好美好'],</span></p>
+<p class="p1"><span class="s1">  F:['🤩','🎉','✨','🥳','💫','🌈','🎊','😝','🚀','⭐','🎆','🎇','🎠','🎡','🎢','🌠','🎯','🎪','🏅','💝'],</span></p>
+<p class="p1"><span class="s1">  G:['啊','耶','喔','欸','哇','噢','吼','嘿','喂','嗯','唷','哈','嗚','啦','ㄟ']</span></p>
+<p class="p1"><span class="s1">},</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">難過: { emoji:'😢',</span></p>
+<p class="p1"><span class="s1">  A:['今天有點難過','今天心情很差','今天心裡悶悶的','今天有點低落','今天眼眶一直紅','今天不想說話','今天感覺很委屈','今天有點崩潰','今天心很空','今天整個不對勁','今天心情超差','今天有點想哭','今天心裡超重','今天整個很沮喪','今天悶到不行','今天感覺很孤單','今天有點失落','今天心裡有事','今天整個陰天','今天心情沉沉的','今天整個人很喪','今天感覺好委屈','今天眼淚一直想掉','今天心情低到谷底','今天感覺好空虛','今天整個灰灰的','今天感覺被全世界拋棄','今天好想找個角落躲起來','今天感覺心快碎了','今天情緒一直在崩邊緣','今天心裡有個洞','今天感覺什麼都沒意思','今天無力感很強','今天感覺自己很渺小','今天超難受的','今天有點想逃掉','今天整個人很脆弱','今天感覺需要被抱抱','今天哭點很低','今天感覺好迷失'],</span></p>
+<p class="p1"><span class="s1">  B:['因為','就是因為','都是因為','只因為','沒想到因為','唉都是因為','偏偏因為','就在','全怪','拜那個所賜','讓我難過的是','讓我崩潰的是','讓我想哭的是','搞得我難過的是','讓我心碎的是','讓我受傷的就是','搞得我低落的是','讓我失落的是','讓我心裡難受的是','惹我傷心的就是'],</span></p>
+<p class="p1"><span class="s1">  C:['跟好朋友吵架了','被閨蜜突然冷落','考試考了很爛的成績','被老師當眾念了好久','被同學嘲笑了','午休一個人孤單坐著','忘記帶超重要的東西','被排擠的感覺很難受','說了冷笑話沒人笑','被群組已讀不回','被對方取消備註了','喜歡的人跟別人在一起','考卷拿回來分數超差','報告被老師說做得不好','朋友忘記等我一起走','跟家人大吵了一架','感覺被身邊的人誤解','群組沒人回我的訊息','被老師當眾指名批評','今天一個人孤單吃午餐','不小心說錯話傷到朋友','因為粗心考試扣了好多分','感覺自己什麼都做不好','被同學說了刺傷我的話','感覺大家都有伴只有我沒有','好朋友突然說要跟我絕交','覺得被最信任的人背叛了','下雨天沒有人等我','看到別人分享超羨慕但我沒有','說了心裡話卻沒人當一回事','今天拼命努力卻沒有結果','失去了一直很珍惜的東西','感覺自己一直在付出卻沒有回應','幫了人很多卻沒有一句謝謝','覺得自己在這個班級消失了也沒人發現','秘密被傳出去了','感覺說什麼都是錯的','今天被當成出氣筒','最在意的事被輕描淡寫地否定了','覺得自己不夠好'],</span></p>
+<p class="p1"><span class="s1">  D:['心裡空空的','不知道該怎麼辦','一個人坐著發呆','很想找人說說話','感覺超委屈','眼淚快要掉下來','假裝沒事其實很難','希望今天快點結束','看什麼都沒意思','不知道自己哪裡做錯了','想哭卻哭不出來','一個人默默走路回家','感覺好沉重','需要一個擁抱','心好酸','說不清楚的難受','有點想逃掉','整個鼻子超酸','靜靜坐著發呆','感覺心裡空了一塊','整個人很沒力氣','感覺活得好累','不想讓人看到脆弱的一面','在廁所偷哭了一下','假笑到臉都痠了','感覺什麼都無所謂了','就算說了也沒人懂','心情重到想消失一下','不知道跟誰說才好','感覺自己是透明的'],</span></p>
+<p class="p1"><span class="s1">  E:['難過但還是要撐下去','今天就這樣吧','等我緩一緩','明天會更好的','需要一個人靜靜','哭一哭就好了','沒事的慢慢來','深呼吸放鬆一下','睡一覺就好了','明天又是新的一天','先把情緒放一邊','這種感覺會過去的','給自己一點時間','悲傷也是一種感覺沒關係','難過了就難過吧'],</span></p>
+<p class="p1"><span class="s1">  F:['😢','🥺','💔','😞','😔','🫂','🌧️','😭','🫧','💧','🌨️','😿','🖤','💙','🌑','🌂','🌊','🫀','😿','🩹'],</span></p>
+<p class="p1"><span class="s1">  G:['啊','唉','喔','嗯','哦','嘿','哎','呢','吧','啦','嗚','哈','欸','嘛','喂']</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">}; // end P</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">// 25 種句子結構</span></p>
+<p class="p1"><span class="s1">const STRUCTS = [</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}，${b}${c}，${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}！${c}讓我${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}，${b}${c}，整個人${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${c}，讓我${a}，${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}，${d}，就是${b}${c}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${b}${c}，所以${a}，${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}${g}，${b}${c}嘛，${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`哎呀${a}，${c}，${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}，${e}，${b}${c}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${c}嘛，${a}，${e}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}${g}！${c}，真的是${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${b}${c}，${a}，${e}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}欸，${c}，整個${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}，${d}，${e}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${c}這件事，讓我${a}，${d}${g}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`今天${b}${c}，讓我${a}，${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}${g}，一切都是${b}${c}，${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}，${b}${c}，${e}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}，${d}，${c}真的太${b}了${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`哎${a}，${c}，${d}，${e}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${b}${c}的關係，${a}，整個${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`說到底${a}，${b}${c}嘛，${e}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}${g}，${c}，${d}，${e}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`就${b}${c}這件事，讓我${a}，${d}${f}`,</span></p>
+<p class="p1"><span class="s1">  (a,b,c,d,e,f,g)=&gt;`${a}，${c}，${d}，${e}${g}${f}`</span></p>
+<p class="p1"><span class="s1">];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function r(arr){return arr[Math.floor(Math.random()*arr.length)];}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function build(mood){</span></p>
+<p class="p1"><span class="s1">  const p=P[mood];</span></p>
+<p class="p1"><span class="s1">  return r(STRUCTS)(r(p.A),r(p.B),r(p.C),r(p.D),r(p.E),r(p.F),r(p.G));</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function calcTotal(){</span></p>
+<p class="p1"><span class="s1">  let t=BigInt(0);</span></p>
+<p class="p1"><span class="s1">  for(const m of Object.keys(P)){</span></p>
+<p class="p1"><span class="s1">    const p=P[m];</span></p>
+<p class="p1"><span class="s1">    t+=BigInt(p.A.length)*BigInt(p.B.length)*BigInt(p.C.length)*BigInt(p.D.length)*BigInt(p.E.length)*BigInt(p.F.length)*BigInt(p.G.length)*BigInt(STRUCTS.length);</span></p>
+<p class="p1"><span class="s1">  }</span></p>
+<p class="p1"><span class="s1">  return t;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">// 顯示計算結果</span></p>
+<p class="p1"><span class="s1">function fmtBig(n){</span></p>
+<p class="p1"><span class="s1">  const s=n.toString();</span></p>
+<p class="p1"><span class="s1">  const len=s.length;</span></p>
+<p class="p1"><span class="s1">  if(len&gt;=13)return (Number(n)/1e12).toFixed(1)+'兆';</span></p>
+<p class="p1"><span class="s1">  if(len&gt;=9)return (Number(n)/1e8).toFixed(1)+'億';</span></p>
+<p class="p1"><span class="s1">  return Number(n).toLocaleString();</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function calcSingle(mood){</span></p>
+<p class="p1"><span class="s1">  const p=P[mood];</span></p>
+<p class="p1"><span class="s1">  return BigInt(p.A.length)*BigInt(p.B.length)*BigInt(p.C.length)*BigInt(p.D.length)*BigInt(p.E.length)*BigInt(p.F.length)*BigInt(p.G.length)*BigInt(STRUCTS.length);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">const recent={};</span></p>
+<p class="p1"><span class="s1">function getUnique(mood){</span></p>
+<p class="p1"><span class="s1">  if(!recent[mood])recent[mood]=[];</span></p>
+<p class="p1"><span class="s1">  let s,n=0;</span></p>
+<p class="p1"><span class="s1">  do{s=build(mood);n++;}while(recent[mood].includes(s)&amp;&amp;n&lt;200);</span></p>
+<p class="p1"><span class="s1">  recent[mood].push(s);</span></p>
+<p class="p1"><span class="s1">  if(recent[mood].length&gt;80)recent[mood].shift();</span></p>
+<p class="p1"><span class="s1">  return s;</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">// ── UI ──</span></p>
+<p class="p1"><span class="s1">let mood='開心', hist=[];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">const now=new Date();</span></p>
+<p class="p1"><span class="s1">document.getElementById('dateDisplay').textContent=now.toLocaleDateString('zh-TW',{year:'numeric',month:'long',day:'numeric',weekday:'long'});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">const total=calcTotal();</span></p>
+<p class="p1"><span class="s1">document.getElementById('totalCount').textContent=fmtBig(total)+'＋';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function sel(btn){</span></p>
+<p class="p1"><span class="s1">  document.querySelectorAll('.mb').forEach(b=&gt;b.classList.remove('active'));</span></p>
+<p class="p1"><span class="s1">  btn.classList.add('active');</span></p>
+<p class="p1"><span class="s1">  mood=btn.dataset.mood;</span></p>
+<p class="p1"><span class="s1">  // Update counter to show this mood's combinations</span></p>
+<p class="p1"><span class="s1">  const single=calcSingle(mood);</span></p>
+<p class="p1"><span class="s1">  document.getElementById('totalCount').textContent=fmtBig(single)+'＋（單一心情）';</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function gen(){</span></p>
+<p class="p1"><span class="s1">  const s=getUnique(mood);</span></p>
+<p class="p1"><span class="s1">  const em=P[mood].emoji;</span></p>
+<p class="p1"><span class="s1">  const rc=document.getElementById('rc');</span></p>
+<p class="p1"><span class="s1">  const rtx=document.getElementById('rtx');</span></p>
+<p class="p1"><span class="s1">  const cc=document.getElementById('cc');</span></p>
+<p class="p1"><span class="s1">  document.getElementById('rme').textContent=em;</span></p>
+<p class="p1"><span class="s1">  rc.classList.remove('show');</span></p>
+<p class="p1"><span class="s1">  void rc.offsetWidth;</span></p>
+<p class="p1"><span class="s1">  rc.classList.add('show');</span></p>
+<p class="p1"><span class="s1">  rtx.innerHTML=''; cc.textContent='';</span></p>
+<p class="p1"><span class="s1">  let i=0;</span></p>
+<p class="p1"><span class="s1">  const cur=document.createElement('span'); cur.className='cur';</span></p>
+<p class="p1"><span class="s1">  function t(){</span></p>
+<p class="p1"><span class="s1">    if(i&lt;s.length){</span></p>
+<p class="p1"><span class="s1">      rtx.textContent=s.slice(0,++i);</span></p>
+<p class="p1"><span class="s1">      rtx.appendChild(cur);</span></p>
+<p class="p1"><span class="s1">      cc.textContent=`字數：${i} 字`;</span></p>
+<p class="p1"><span class="s1">      setTimeout(t,40+Math.random()*35);</span></p>
+<p class="p1"><span class="s1">    } else {</span></p>
+<p class="p1"><span class="s1">      cur.remove();</span></p>
+<p class="p1"><span class="s1">      cc.textContent=`字數：${s.length} 字`;</span></p>
+<p class="p1"><span class="s1">      addHist(s,mood,em);</span></p>
+<p class="p1"><span class="s1">    }</span></p>
+<p class="p1"><span class="s1">  }</span></p>
+<p class="p1"><span class="s1">  t();</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function addHist(text,m,em){</span></p>
+<p class="p1"><span class="s1">  const time=new Date().toLocaleTimeString('zh-TW',{hour:'2-digit',minute:'2-digit'});</span></p>
+<p class="p1"><span class="s1">  hist.unshift({text,m,em,time});</span></p>
+<p class="p1"><span class="s1">  const hc=document.getElementById('hc'); hc.classList.add('show');</span></p>
+<p class="p1"><span class="s1">  document.getElementById('hl').innerHTML=hist.slice(0,8).map(x=&gt;`</span></p>
+<p class="p1"><span class="s1">    &lt;div class="hi"&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;div style="font-size:1.1rem;flex-shrink:0;margin-top:2px;"&gt;${x.em}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">      &lt;div&gt;&lt;div class="hiw"&gt;${x.text}&lt;/div&gt;&lt;div class="hit"&gt;${x.m} · ${x.time}&lt;/div&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1">    &lt;/div&gt;`).join('');</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function cp(){</span></p>
+<p class="p1"><span class="s1">  const text=document.getElementById('rtx').textContent;</span></p>
+<p class="p1"><span class="s1">  if(!text)return;</span></p>
+<p class="p1"><span class="s1">  const fb=()=&gt;{const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);showToast('✅ 已複製！');};</span></p>
+<p class="p1"><span class="s1">  navigator.clipboard?navigator.clipboard.writeText(text).then(()=&gt;showToast('✅ 已複製到剪貼簿！')).catch(fb):fb();</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">function showToast(msg){</span></p>
+<p class="p1"><span class="s1">  const t=document.getElementById('toast');</span></p>
+<p class="p1"><span class="s1">  t.textContent=msg; t.classList.add('show');</span></p>
+<p class="p1"><span class="s1">  setTimeout(()=&gt;t.classList.remove('show'),2500);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">for(let i=0;i&lt;14;i++){</span></p>
+<p class="p1"><span class="s1">  const b=document.createElement('div');b.className='bubble';</span></p>
+<p class="p1"><span class="s1">  const sz=Math.random()*90+20;</span></p>
+<p class="p1"><span class="s1">  b.style.cssText=`width:${sz}px;height:${sz}px;left:${Math.random()*100}%;animation-duration:${Math.random()*15+10}s;animation-delay:${Math.random()*12}s;`;</span></p>
+<p class="p1"><span class="s1">  document.body.appendChild(b);</span></p>
+<p class="p1"><span class="s1">}</span></p>
+<p class="p1"><span class="s1">&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
